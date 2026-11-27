@@ -13,7 +13,7 @@ I enjoy building engaging applications and expanding my software development ski
 
 <details>
 <summary><b>Other projects</b></summary>
-
+[![Commitrace card](https://commitrace.gamzesirin.com.tr/api/card/ayberkaarda?format=badge)](https://commitrace.gamzesirin.com.tr/u/ayberkaarda)
 <br>
 
 -   [Inertia](https://github.com/ayberkaarda/Inertia) > Supercharge team productivity with this AI-driven agile workspace. Features real-time collaboration, Kanban boards, and a gamified skill matrix.
